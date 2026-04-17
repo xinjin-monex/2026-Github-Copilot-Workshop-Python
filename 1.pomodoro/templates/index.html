@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ポモドーロタイマー</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <main class="app-card">
+        <header class="app-header">
+          <h1>ポモドーロタイマー</h1>
+          <div class="window-controls">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </header>
+
+        <p class="status-label">作業中</p>
+
+        <section class="timer-panel">
+          <div class="timer-ring">
+            <div class="timer-fill"></div>
+            <div class="timer-inner">
+              <span class="timer-value">25:00</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="action-buttons">
+          <button type="button" class="button primary-button">開始</button>
+          <button type="button" class="button secondary-button">リセット</button>
+        </section>
+
+        <section class="progress-panel">
+          <div class="progress-card">
+            <div class="progress-header">
+              <span>今日の進捗</span>
+            </div>
+            <div class="progress-body">
+              <div class="progress-item">
+                <p class="progress-number">4</p>
+                <p class="progress-label-small">完了</p>
+              </div>
+              <div class="progress-item">
+                <p class="progress-number highlight">1時間40分</p>
+                <p class="progress-label-small">集中時間</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/timer.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  </body>
+</html>
